@@ -1,6 +1,6 @@
 # Project Description
 
-##### This project is a full-stack clone of the popular accommodation booking platform AirBnB. The goal is to build a functional web application that allows users to browse property listings, view detailed property information, and complete bookings. The project will cover frontend development, backend APIs, database design, and deployment.
+This project is a full-stack clone of the popular accommodation booking platform AirBnB. The goal is to build a functional web application that allows users to browse property listings, view detailed property information, and complete bookings. The project will cover frontend development, backend APIs, database design, and deployment.
 
 # Learning Objectives
 
@@ -12,9 +12,9 @@
 
 # Tech Stack
 
-**Frontend:** HTML, CSS, JavaScript (React or similar framework)
-**Version Control:** Git and GitHub
-**Design Tools:** Figma for UI/UX design
+1. **Frontend:** HTML, CSS, JavaScript (React or similar framework)
+2. **Version Control:** Git and GitHub
+3. **Design Tools:** Figma for UI/UX design
 
 # Requirements
 
@@ -43,12 +43,11 @@
 # Best Practices
 
 - Code Organization: Maintain clean, modular code structure
-
-* Version Control: Use feature branches and meaningful commit messages
-* Responsive Design: Ensure mobile-first approach
-* Accessibility: Follow WCAG guidelines
-* Documentation: Keep all project documentation updated
-* Testing: Implement unit and integration tests
+- Version Control: Use feature branches and meaningful commit messages
+- Responsive Design: Ensure mobile-first approach
+- Accessibility: Follow WCAG guidelines
+- Documentation: Keep all project documentation updated
+- Testing: Implement unit and integration tests
 
 # UI/UX Design Planning
 
@@ -59,38 +58,38 @@
 - Ensure fast loading times
 - Prioritize mobile responsiveness
 
-# Key Features
+2. Key Features
 
 - Property search and filtering
 - Detailed property viewing
 - Secure checkout process
 - User authentication
 
-# Primary Pages
+3. Primary Pages
 
-**Property Listing View:** Grid display of available properties with filters
-**Listing Detailed View:** Complete property details with images and booking form
-**Simple Checkout View:** Streamlined payment and booking confirmation
+- **Property Listing View:** Grid display of available properties with filters
+- **Listing Detailed View:** Complete property details with images and booking form
+- **Simple Checkout View:** Streamlined payment and booking confirmation
 
 # Importance of User-Friendly Design
 
-##### A well-designed booking system reduces friction in the user journey, increases conversion rates, and improves customer satisfaction. Clear navigation, intuitive interfaces, and responsive design are critical for success.
+A well-designed booking system reduces friction in the user journey, increases conversion rates, and improves customer satisfaction. Clear navigation, intuitive interfaces, and responsive design are critical for success.
 
 # Figma Design Specifications
 
 **Color Styles:**
 
-Primary: hsla(164, 49%, 40%, 1);
-Secondary: hsla(40, 100%, 50%, 1);
-Secondary/Text: hsla(282, 16%, 8%, 1);
-Background: hsla(0, 0%, 100%, 1);
-Secondary Text: #717171
+1. Primary: hsla(164, 49%, 40%, 1);
+2. Secondary: hsla(40, 100%, 50%, 1);
+3. Secondary/Text: hsla(282, 16%, 8%, 1);
+4. Background: hsla(0, 0%, 100%, 1);
+5. Secondary Text: #717171
 
 **Typography:**
 
-Primary Font: Quicksand, Medium (500), 16px
-Headings: Quicksand, Bold (700), 24px-32px
-Secondary Text: Quicksand, Book (400), 14px
+1. Primary Font: Quicksand, Medium (500), 16px
+2. Headings: Quicksand, Bold (700), 24px-32px
+3. Secondary Text: Quicksand, Book (400), 14px
 
 # Project Roles and Responsibilities
 
@@ -121,7 +120,7 @@ Secondary Text: Quicksand, Book (400), 14px
 - Favorite button
 - Responsive layout
 
-#Footer
+3. Footer
 
 - Site links
 - Company information
